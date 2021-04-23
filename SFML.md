@@ -49,7 +49,8 @@ int main()
     }
 
     return 0;
-}```
+}
+```
 
 ## More:
 * https://www.sfml-dev.org/faq.php#build-link-static
